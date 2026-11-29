@@ -3,12 +3,13 @@ header {
 }
 
 footer {
+  z-index: 30;
   height: 20svh;
 }
 
 .content {
   display: flex;
-  min-height: 80svh;
+  min-height: 70svh;
 
   >* {
     border: 1px solid var(--border);

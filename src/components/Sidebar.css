@@ -1,15 +1,46 @@
 .sidebar-inner {
-  padding: 32px;
+  padding: 32px 20px;
   align-self: start;
   max-height: 100dvh;
   overflow-y: auto;
   overflow-x: visible;
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
   text-align: left;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
   padding-left: 0;
   padding-top: 0;
+
+  &:hover {
+    scrollbar-color: var(--border) transparent;
+  }
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    border-radius: 999px;
+  }
+
+  &:hover::-webkit-scrollbar-thumb {
+    background-color: var(--border);
+  }
+
+  &::-webkit-scrollbar-button {
+    display: none;
+  }
+
+  ul {
+    padding-left: 1rem;
+  }
 
   li {
     text-decoration: none;
@@ -98,11 +129,16 @@ aside {
   .sidebar {
     position: sticky;
     top: 24px;
+    max-height: 70svh;
+    margin-bottom: 3rem;
+
+    .sidebar-nav, .sidebar-inner {
+      height: 100%;
+    }
 
     @media (max-width: 1024px) {
         top: 15px;
       }
-    z-index: 10;
 
     .sidebar-toggle {
       position: absolute;

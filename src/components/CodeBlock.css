@@ -53,6 +53,31 @@
 
         font-variant-ligatures: common-ligatures contextual;
         font-feature-settings: 'calt', 'liga';
+
+        &:hover {
+            scrollbar-color: var(--border) transparent;
+        }
+
+        &::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background-color: transparent;
+            border-radius: 999px;
+        }
+
+        &:hover::-webkit-scrollbar-thumb {
+            background-color: var(--border);
+        }
+
+        &::-webkit-scrollbar-button {
+            display: none;
+        }
     }
 
     code {
@@ -72,7 +97,7 @@
         right: 0;
         transform: translateY(calc(2.5rem + 2px)) translateX(-0.5rem);
     }
-    
+
     &:not([data-language]) button {
         transform: translateY(0.5rem) translateX(-0.5rem);
     }

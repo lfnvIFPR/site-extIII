@@ -129,8 +129,8 @@ aside {
   .sidebar {
     position: sticky;
     top: 24px;
-    max-height: 70svh;
-    margin-bottom: 3rem;
+    max-height: 80svh;
+    margin-bottom: 5svh;
 
     .sidebar-nav, .sidebar-inner {
       height: 100%;

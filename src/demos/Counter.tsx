@@ -16,10 +16,12 @@ export function Counter({ step, decrement = false }: CounterProps) {
 
   const delta = decrement ? -step : step
 
-  return (
+  return (<div style={{display: 'flex', flexDirection: 'column'}}>
+    <h4>Contador interativo</h4>
     <button type="button" id="counterDemo" onClick={() => setCount((current) => current + delta)}>
-      Count: {count} ({delta > 0 ? '+' : ''}
+      Valor atual: {count} ({delta > 0 ? '+' : ''}
       {delta})
     </button>
+  </div>
   )
 }

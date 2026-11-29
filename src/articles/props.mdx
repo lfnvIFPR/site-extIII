@@ -6,7 +6,7 @@ Seja bem-vindo ao módulo principal sobre React! Se nos módulos anteriores foca
 
 Neste primeiro capítulo, vamos desvendar o que é o React, por que ele revolucionou a criação de interfaces web e qual é o conceito central que sustenta toda a sua arquitetura: os componentes.
 
-### O que é o React e por que ele surgiu?
+## O que é o React e por que ele surgiu?
 
 Criado e mantido pelo Facebook (Meta), o React é uma biblioteca JavaScript declarativa e eficiente para a construção de interfaces de usuário (User Interfaces ou UIs).
 
@@ -17,14 +17,14 @@ O React mudou essa lógica ao introduzir uma abordagem declarativa:
 - Você descreve como a interface deve se parecer com base em um determinado estado de dados.
 - Quando os dados mudam, o próprio React calcula de forma inteligente e eficiente o que precisa ser atualizado na tela, alterando apenas os elementos necessários através do seu Virtual DOM.
 
-### O Conceito Fundamental: Componentes
+## Componentes
 
 Se você olhar para qualquer site moderno (como o YouTube, o GitHub ou um painel de controle), perceberá que a tela é composta por repetições de elementos visuais: barras de navegação, cards de produtos, botões, avatares e listas.
 
 O React propõe que você divida a sua interface inteira em pequenos blocos independentes, reutilizáveis e isolados chamados Componentes.
 
-- **O que é um componente?** Em termos práticos, um componente React é uma função em JavaScript que retorna um pedaço de estrutura visual (parecido com HTML).
-- **Reutilização:** Um componente de "Botão" ou "Card de Usuário" pode ser escrito uma única vez e reutilizado dezenas de vezes em diferentes páginas da aplicação, recebendo dados diferentes através de propriedades.
+Em termos práticos, um componente React é uma função em JavaScript que retorna um pedaço de estrutura visual (parecido com HTML).
+> **Reutilização:** Um componente de "Botão" ou "Card de Usuário" pode ser escrito uma única vez e reutilizado dezenas de vezes em diferentes páginas da aplicação, recebendo dados diferentes através de propriedades.
 
 ### JSX
 
@@ -57,8 +57,8 @@ No Capítulo 1, aprendemos que o React divide a interface em pequenos blocos ind
 
 Pense nas props de um componente exatamente como os parâmetros de uma função em JavaScript ou os argumentos de uma tag HTML (`<img src="foto.jpg" alt="Perfil" />`).
 
-- Enquanto o HTML padrão possui atributos fixos (`src`, `href`, `className`), os componentes React permitem que você crie seus próprios atributos personalizados.
-- As props são imutáveis do ponto de vista do componente que as recebe (ou seja, o componente filho pode ler e exibir os dados, mas nunca modificá-los diretamente; quem controla o dado é sempre o componente pai).
+Enquanto o HTML padrão possui atributos fixos (`src`, `href`, `className`), os componentes React permitem que você crie seus próprios atributos personalizados.
+As props são imutáveis do ponto de vista do componente que as recebe (ou seja, o componente filho pode ler e exibir os dados, mas nunca modificá-los diretamente; quem controla o dado é sempre o componente pai).
 
 ### Passando e Recebendo Props na Prática
 
@@ -97,9 +97,10 @@ function App() {
   return (
     <div>
       <h1>Equipe de Desenvolvimento</h1>
-      {/* Passando props personalizadas para o componente */}
+     
       <CardPerfil cargo="Engenheiro de QA & Backend" cidade="Curitiba" nome="Gabriel Marques"/>
       <CardPerfil cargo="Desenvolvedora Frontend" cidade="São Paulo" nome="Ana Souza"/>
+      
     </div>
   );
 }

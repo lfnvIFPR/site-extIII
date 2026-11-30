@@ -761,10 +761,9 @@ form.`,(0,j.jsx)(t.span,{className:`hljs-title function_`,children:`addEventList
 `,(0,j.jsxs)(t.li,{children:[(0,j.jsx)(t.code,{children:`.value`}),` é a forma de ler o que o usuário digitou em um campo. No React, isso aparecerá como `,(0,j.jsx)(t.code,{children:`e.target.value`}),`.`]}),`
 `]})]})}function yi(e={}){let{wrapper:t}={...A(),...e.components};return t?(0,j.jsx)(t,{...e,children:(0,j.jsx)(vi,{...e})}):vi(e)}var bi=s({default:()=>Ci,meta:()=>xi}),xi={title:`Código e editor`,order:0,chapter:0};function Si(e){let t={a:`a`,code:`code`,h1:`h1`,h2:`h2`,h3:`h3`,li:`li`,ol:`ol`,p:`p`,...A(),...e.components};return(0,j.jsxs)(j.Fragment,{children:[(0,j.jsx)(t.h1,{id:`código-e-editor`,children:`Código e editor`}),`
 `,(0,j.jsx)(t.p,{children:`Neste módulo, vamos aprender a preparar o ambiente de desenvolvimento e conhecer as ferramentas e tecnologias básicas utilizadas na criação de páginas web. O conteúdo será apresentado de forma gradual, com exemplos simples para que cada conceito possa ser praticado.`}),`
-`,(0,j.jsx)(t.p,{children:`Para começar`}),`
 `,(0,j.jsx)(t.h2,{id:`como-funciona-um-código`,children:`Como funciona um código?`}),`
 `,(0,j.jsx)(t.p,{children:`Um programa é um conjunto de instruções binárias que o computador executa para realizar tarefas. As Linguagens de programação são responsáveis por fazerem a tradução da nossa escrita semântica para o binário do computador.`}),`
-`,(0,j.jsx)(t.p,{children:`Para escrever o código, utilizaremos o Visual Studio Code(VS Code), um editor que oferece recursos para facilitar a organização dos arquivos.`}),`
+`,(0,j.jsx)(t.p,{children:`Para escrever o código, utilizaremos o Visual Studio Code (ou VS Code, VSC, Code, "o editor"), um editor que oferece recursos para facilitar a organização dos arquivos.`}),`
 `,(0,j.jsx)(t.h3,{id:`instalando-o-vs-code`,children:`Instalando o VS Code`}),`
 `,(0,j.jsxs)(t.ol,{children:[`
 `,(0,j.jsxs)(t.li,{children:[`Acesse o site oficial: `,(0,j.jsx)(t.a,{href:`https://code.visualstudio.com/`,children:`https://code.visualstudio.com/`})]}),`
